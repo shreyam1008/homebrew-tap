@@ -7,25 +7,25 @@ class Protopeek < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/shreyam1008/ProtoPeek/releases/download/v0.11.0/protopeek_0.11.0_osx_arm64.tar.gz"
-      sha256 "821686eb31401e61a2052507eec1f7e9fc2dda36389baf755bf04b7b1584041f"
+      url "https://github.com/shreyam1008/ProtoPeek/releases/download/v0.12.1/protopeek_0.12.1_osx_arm64.tar.gz"
+      sha256 "827e8080405d3f5e0609f857043990acc3915d6725b192be69a7879b53b2801a"
     end
 
     on_intel do
-      url "https://github.com/shreyam1008/ProtoPeek/releases/download/v0.11.0/protopeek_0.11.0_osx_x86_64.tar.gz"
-      sha256 "e7467a66cf4f82208471d052e1357e7c4ce1524c986ca7f01c3138d62f742747"
+      url "https://github.com/shreyam1008/ProtoPeek/releases/download/v0.12.1/protopeek_0.12.1_osx_x86_64.tar.gz"
+      sha256 "e809712e49301ce8b0f80da530e9af84de7c5213ae9fa3ae88e29cce9a81faa3"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/shreyam1008/ProtoPeek/releases/download/v0.11.0/protopeek_0.11.0_linux_arm64.tar.gz"
-      sha256 "1cda92160d301afb7316a6f018fef6211d0faeffdc297de80ac4998267df14ba"
+      url "https://github.com/shreyam1008/ProtoPeek/releases/download/v0.12.1/protopeek_0.12.1_linux_arm64.tar.gz"
+      sha256 "ce338767d720cc122096ca8ef10de4a968e2e30fdd7152a7c64f3a50241c73b4"
     end
 
     on_intel do
-      url "https://github.com/shreyam1008/ProtoPeek/releases/download/v0.11.0/protopeek_0.11.0_linux_x86_64.tar.gz"
-      sha256 "1547a9867bd47f7b6896504f55969c01529eb4c71c4abbec915853f010ccdb01"
+      url "https://github.com/shreyam1008/ProtoPeek/releases/download/v0.12.1/protopeek_0.12.1_linux_x86_64.tar.gz"
+      sha256 "08a814142cb59229285342b5d6c93106875e3387097b5c1a7eec9d0dd12560c0"
     end
   end
 
